@@ -1,4 +1,5 @@
-<<<<<<< HEAD
+
+
 let num1 = Number(prompt('Подайте перше число:'));
 let num2 = Number(prompt('Подайте друге число:'));
 const sum = num1 + num2 ;
@@ -8,7 +9,7 @@ if (sum % 5 === 0 ) {
 }
 else {
     alert('Cума не кратна 5')
-=======
+
 const firstDish = 'Чай';
 const secondDish = 'Кава';
 const thirdDish = 'Сік';
@@ -36,5 +37,19 @@ if (userChoice === 1) {
   alert('Ви обрали воду');
 } else {
   alert('Такого напою у нас нема');
->>>>>>> secondTask
+
 }
+
+let purchaseAmount = Number(prompt('Введіть суму покупки:'));
+let discount = 0;
+
+if (purchaseAmount > 800) {
+  discount = 5;
+} else if (purchaseAmount > 500) {
+  discount = 3;
+}
+
+let finalAmount = purchaseAmount - (purchaseAmount * discount / 100);
+
+alert(`Сума зі знижкою: ${finalAmount} грн.`);
+
