@@ -1,10 +1,9 @@
-// Inline checks are used instead of a helper function (check: null, empty, NaN, 0)
+
 
 //first
 let input1 = prompt('Подайте перше число:');
 let input2 = prompt('Подайте друге число:');
 
-// Expanded inline validation (no helper function)
 if (
     input1 === null || input1.trim() === '' || isNaN(Number(input1)) || Number(input1) === 0 ||
     input2 === null || input2.trim() === '' || isNaN(Number(input2)) || Number(input2) === 0
@@ -28,7 +27,6 @@ const secondDish = 'Кава';
 const thirdDish = 'Сік';
 const fourthDish = 'Вода';
 
-// Показываем меню прямо в prompt, чтобы пользователь сразу видел варианты
 let userChoiceStr = prompt('Чого бажаете? Введіть номер напою:\n1 - ' + firstDish + '\n2 - ' + secondDish + '\n3 - ' + thirdDish + '\n4 - ' + fourthDish);
 
 if (userChoiceStr === null || userChoiceStr.trim() === '') {
@@ -82,7 +80,6 @@ if (
     let firstNumber = Number(firstInput);
     let secondNumber = Number(secondInput);
 
-    // додаткова перевірка на ділення на нуль
     if (secondNumber === 0) {
         alert('Друге число не може бути 0 (ділення на нуль)');
     } else {
